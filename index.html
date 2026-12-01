@@ -176,6 +176,7 @@ footer.foot{text-align:center;color:var(--muted);font-size:.8rem;margin-top:50px
     <button class="tab" data-t="fc">🃏 Flashcards</button>
     <button class="tab" data-t="sumdoc">📄 Summary</button>
     <span class="tgroup">— exam prep —</span>
+    <button class="tab prep" data-t="cases">🧩 Case Practice</button>
     <button class="tab prep" data-t="mock">📝 Mock Test</button>
     <button class="tab prep" data-t="cheat">🎯 Cheat Sheet</button>
     <button class="tab prep" data-t="summary">🌙 Last Read</button>
@@ -1425,6 +1426,214 @@ td,th{border:1px solid #c9bfb4;padding:2px 4px;vertical-align:top;text-align:lef
 </section>
 <!-- ============ CHEAT SHEET END ============ -->
 
+
+
+<!-- ================= CASE PRACTICE ================= -->
+<section class="panel" id="cases">
+  <style>
+    #cases .exam{border:1px solid var(--line);border-radius:14px;padding:4px 18px 10px;margin:18px 0;background:var(--cream2)}
+    #cases .exam>summary{cursor:pointer;list-style:none;padding:14px 0;font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--ink)}
+    #cases .exam>summary::-webkit-details-marker{display:none}
+    #cases .casetxt p{margin:0 0 10px;color:var(--ink2)}
+    #cases table.t{width:100%;border-collapse:collapse;font-size:.9rem;color:var(--ink2)}
+    #cases table.t th,#cases table.t td{border-bottom:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}
+    #cases table.t th{color:var(--ink)}
+  </style>
+  <div class="banner">
+    <div class="lbl">Exam prep · Case Practice</div>
+    <h2>🧩 Full exams in the professor's format — write first, then open.</h2>
+    <p>The professor's exam-preparation document sets the format: <strong>two cases, five questions, 100 points</strong> — one long case on a company mixing strategy and the marketing mix, and one short case built for segmentation and targeting. Exam A is her document with model answers; Exams B and C are practice exams in the same shape that cover the rest of the course.</p>
+  </div>
+
+  <div class="callout take"><span class="h">✅ How to use these</span>1) Study the concepts in the unit tabs first. 2) Sit one exam at a time, closed notes, <strong>timed as the real exam</strong>, writing by hand. 3) Only then open the model answers and score with the ☐ checks. 4) Re-drill any list that did not come back complete. Model answers show one full-marks shape; other well-justified answers can also score. <span class="pill">⧉ model answers and score splits are study aids, not the professor's pauta</span></div>
+
+  <div class="callout trap"><span class="h">⚠️ "Long and heavy"</span>The final is expected to be long. Points are lost to time as much as to knowledge: answer with a <strong>labeled skeleton</strong> (tables where the question says so), one specific fact from the case per part, and move on. Spend minutes in proportion to points.</div>
+
+  <div class="card"><h4>Coverage map — what each exam drills</h4>
+    <table class="t">
+      <tr><th>Exam</th><th>Units IV–V</th><th>Units I–III</th></tr>
+      <tr><td><strong>A</strong> (professor's)</td><td>4Ps · positioning map · segmentation bases (table) · targeting</td><td>Ansoff + competitive advantage</td></tr>
+      <tr><td><strong>B</strong></td><td>Positioning statement · positioning types · checklist · brand-strategy matrix · macro/micro · 5 criteria · targeting matrix</td><td>SWOT · BCG</td></tr>
+      <tr><td><strong>C</strong></td><td>Market levels · Method 1 and Method 2 · forecast data sources · over/under-estimation · price and promotion decisions</td><td>B2B vs B2C · buying centre · needs/wants/demand · 5-step process · influencing factors · myopia</td></tr>
+    </table>
+  </div>
+
+  <!-- ============ EXAM A ============ -->
+  <details class="exam" open><summary>Exam A — the professor's exam preparation (Don Salva · Velmara)</summary>
+    <div class="callout applied"><span class="h">📌 Source</span>Case text and questions: the professor's <em>Exam Preparation — Marketing I</em> document (summarised here; the full text is in the course folder). Model answers below are written for practice ⧉.</div>
+    <div class="card casetxt"><h4>Case 1 — Cencosud and the launch of Don Salva (summary)</h4>
+      <p>In June 2026 Cencosud — Jumbo hypermarkets, Santa Isabel supermarkets, malls, home improvement and financial services, present in Chile, Colombia, Peru, Brazil and Argentina — opens <strong>Don Salva</strong>, its first <strong>hard-discount</strong> format: ~180 m² stores inside neighbourhoods, tagline <strong>"Acá sí alcanza"</strong>. Inflation and lost purchasing power made price the key purchase driver; in Colombia, D1, Ara and Ísimo were expected to exceed 4,700 stores combined by 2026.</p>
+      <p><strong>Operating model:</strong> reduced assortment of fast-moving essentials for weekly/monthly baskets · <strong>Everyday Low Pricing (EDLP)</strong>, no complex temporary promotions · small neighbourhood stores with low opening cost · <strong>Cencosud private labels</strong> with the right price/quality ratio · automated, data-driven inventory and logistics.</p>
+      <p><strong>Positioning:</strong> the "hybrid or flexible shopper" buys premium at a hypermarket and stocks up on basics at a discounter. Target: the rational, well-informed shopper who plans the budget — lower-middle-income families and middle-income households squeezed by inflation. "Acá sí alcanza" sits in the <strong>"less for much less"</strong> quadrant of the value matrix; positioning rests on trust, closeness and real value, without a "low quality" image. Next test: replicating it across the region — in Colombia (where Cencosud runs Jumbo and Easy) against D1's thousands of stores.</p>
+    </div>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q1 · 30 pts</span>Identify and describe how the marketing mix variables (Product, Price, Place and Promotion) are set up for Don Salva's hard-discount model, based on the operating and strategic practices Cencosud has defined.</summary>
+      <div class="ans">
+        <table class="t">
+          <tr><th>P</th><th>Set-up in Don Salva (case fact)</th><th>Why it fits hard discount</th></tr>
+          <tr><td><strong>Product</strong></td><td>Reduced assortment of fast-moving essentials for weekly/monthly baskets; strong weight of <strong>Cencosud private labels</strong> with equivalent quality; brand "Don Salva" + tagline "Acá sí alcanza".</td><td>Fewer SKUs = lower cost and simpler operation; private labels give the right price/quality ratio and protect margin.</td></tr>
+          <tr><td><strong>Price</strong></td><td><strong>EDLP</strong> — permanently low, transparent prices; no complex temporary promotions. "Less for much less" value position.</td><td>Builds trust and a constant savings promise; avoids promotions that erode value — "consumers learn": don't make the discount price the everyday price (Unit V).</td></tr>
+          <tr><td><strong>Place</strong></td><td>~180 m² stores <strong>inside neighbourhoods</strong>, low opening cost, proximity; automated, data-driven inventory and supply logistics; one-level channel (Cencosud → shopper) with own logistics.</td><td>Convenience (4Cs) and reduced travel time; low cost per store enables fast expansion.</td></tr>
+          <tr><td><strong>Promotion</strong></td><td>One simple message, "Acá sí alcanza", communicating savings, trust and closeness — not temporary deals; must avoid a "low quality" image.</td><td>Awareness of a clear value promise (4As); communicates the differentiator (Unit V promotion).</td></tr>
+        </table>
+        <p class="small">Score-check: ☐ all 4 Ps named and labeled (≈4) ☐ each set-up tied to a case fact (≈4×4) ☐ each justified against the hard-discount logic (≈4×2) ☐ a closing line on consistency with the positioning "Acá sí alcanza" (≈2).</p>
+      </div></details>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q2 · 20 pts</span>Considering Cencosud's expansion plans for Don Salva, determine which Ansoff quadrants the current (Chile) and future actions fall into. Justify using Cencosud's competitive advantages.</summary>
+      <div class="ans">
+        <p><strong>Current — Chile: Product development</strong> (new product · existing market). Cencosud already serves Chilean grocery shoppers with Jumbo and Santa Isabel; Don Salva is a <em>new format/offer</em> for that market. (Defensible variant: it also reaches more price-sensitive customer types, which the deck lists under market development — say so if arguing it.)</p>
+        <p><strong>Future — regional expansion (e.g. Colombia, Peru): Market development</strong> (existing product · new markets): taking the Don Salva format, once proven in Chile, to new geographic markets and new customer types. Not diversification, because the business is still grocery retail.</p>
+        <p><strong>Competitive advantages that justify it:</strong> 1) multi-format retail know-how and scale (Jumbo, Santa Isabel, Easy) · 2) private-label portfolio · 3) automated, data-driven logistics · 4) existing regional presence (Colombia, Peru, Brazil, Argentina) · 5) low-cost small stores enabling fast roll-out. Risk to flag: <strong>cannibalising</strong> Jumbo/Santa Isabel, and a price war with D1 in Colombia.</p>
+        <p class="small">Score-check: ☐ Chile quadrant named + justified with the product/market logic (≈8) ☐ expansion quadrant named + justified (≈8) ☐ ≥2 case-based competitive advantages (≈4).</p>
+      </div></details>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q3 · 10 pts</span>Draw a positioning map for the supermarket channel in Chile: choose the 2 variables for the axes and position Jumbo and Don Salva.</summary>
+      <div class="ans">
+        <p><strong>Axes</strong> (two important, uncorrelated attributes): X = <strong>price level</strong> (low → high) · Y = <strong>assortment &amp; shopping experience</strong> (basic essentials → complete experience).</p>
+        <p><strong>Jumbo</strong>: high price · complete experience (large stores, wide assortment). <strong>Don Salva</strong>: low price · basic essentials (180 m², EDLP, private labels) — "less for much less". Optional: Santa Isabel in the middle (everyday shopping, middle income — Unit IV deck).</p>
+        <p>Label it as a <strong>quadrant map</strong> and note it shows perceptions, to be validated with survey data.</p>
+        <p class="small">Score-check: ☐ 2 axes named with poles (≈4) ☐ both brands placed correctly with a reason (≈4) ☐ map type / perception note (≈2).</p>
+      </div></details>
+
+    <div class="card casetxt"><h4>Case 2 — The alcoholic beverage market in Velmara (summary)</h4>
+      <p>Four regions: <strong>Pinabel</strong> (college town) — parties, picnics, movie nights in large groups; RTD sweet, fruity drinks in colourful cans; affordable price and packaging matter most; students 18–24 sharing apartments. <strong>Aurelis</strong> (capital) — personal moments at home after work or with one friend; low-sugar and alcohol-free drinks with botanicals, adaptogens, electrolytes; active adults 28–45 who care about career and well-being. <strong>Solenne</strong> (coast) — sunsets on terraces, casual after-work groups; fresh, low-alcohol citrus/fruity spritzes, cold sparkling wine, light cocktails; professionals 24–35 in tourism, hospitality and creative industries. <strong>Kovenna</strong> (highlands) — at home after dinner, shared slowly with family; aged spirits with local herbs or honey; 45–65, craft culture for generations.</p>
+      <p>What each group seeks: a <strong>social facilitator</strong> (mass, accessible channels) · a <strong>sensory ritual</strong> of authenticity, origin and craft (will pay more despite moderate purchasing power) · <strong>personal well-being</strong> (specialty bars, minimalist boutiques, transparency) · a <strong>mood enhancer</strong> for relaxation and social connection, without ritual.</p>
+    </div>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q4 · 25 pts</span>Identify and explain how geographic, demographic and behavioural segmentation variables describe the different consumer groups in Velmara. (Tip: use a table.)</summary>
+      <div class="ans">
+        <table class="t">
+          <tr><th>Segment</th><th>Geographic</th><th>Demographic</th><th>Behavioural (occasion · benefit sought · product · channel)</th></tr>
+          <tr><td><strong>Social partiers</strong></td><td>Pinabel — college town</td><td>Students 18–24, shared apartments, limited budget</td><td>Parties, picnics, movie nights in large groups · <strong>social facilitator</strong> · sweet, fruity RTD in colourful cans · price- and packaging-driven · mass, accessible channels</td></tr>
+          <tr><td><strong>Well-being seekers</strong></td><td>Aurelis — capital</td><td>Active adults 28–45, career + physical well-being</td><td>Personal moment at home or with one friend · <strong>personal well-being</strong> · low-sugar / alcohol-free with botanicals, adaptogens, electrolytes · specialty bars, boutique stores, transparency</td></tr>
+          <tr><td><strong>Sunset socialisers</strong></td><td>Solenne — coast</td><td>Professionals 24–35 in tourism, hospitality, creative industries</td><td>Terraces at sunset, casual after-work groups · <strong>mood enhancer</strong> (relaxation, social connection) · fresh, low-alcohol citrus/fruity spritzes, sparkling wine, light cocktails</td></tr>
+          <tr><td><strong>Ritual connoisseurs</strong></td><td>Kovenna — highlands</td><td>Adults 45–65, generational craft culture</td><td>After dinner at home, slowly with family · <strong>sensory ritual</strong> (authenticity, origin, craft) · aged spirits with local herbs/honey · willing to pay more despite moderate income</td></tr>
+        </table>
+        <p><strong>Explain:</strong> geographic variables locate the groups but don't explain them alone; demographics add age and occupation, but the deck asks "is that the whole story?"; <strong>behavioural</strong> variables (occasion, benefit sought) predict choice best — consistent with the course's prediction/cost trade-off (geographic → behavioural). This is microsegmentation: variables competitors may not see.</p>
+        <p class="small">Score-check: ☐ table with all 4 groups (≈4) ☐ geographic per group (≈4) ☐ demographic per group (≈6) ☐ behavioural per group: occasion + benefit sought (≈8) ☐ one-line explanation of why behavioural matters most (≈3).</p>
+      </div></details>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q5 · 15 pts</span>A company plans a low-cost, sweet and fruity RTD line in eye-catching cans. Based strictly on the segments, determine the ideal target market and justify it with the demographic and geographic profile and preferences of the selected consumer.</summary>
+      <div class="ans">
+        <p><strong>Target: Pinabel's students ("social partiers").</strong> <strong>Geographic:</strong> the college town. <strong>Demographic:</strong> 18–24, students sharing apartments, low budget. <strong>Preferences:</strong> RTD formats, sweet and fruity flavours, colourful cans; affordable price and packaging matter more than sophistication; the drink is a <em>social facilitator</em> for parties and picnics; mass, accessible channels.</p>
+        <p><strong>Why not the others:</strong> Aurelis wants low-sugar/alcohol-free; Solenne wants fresh, low-alcohol citrus serves; Kovenna wants aged, crafted spirits and pays for authenticity. Check with the course's criteria: the segment is <strong>substantial</strong> (most consumption in college towns), <strong>accessible</strong> (mass channels), <strong>differentiable</strong> and <strong>actionable</strong> (price, cans, flavours).</p>
+        <p class="small">Score-check: ☐ correct segment named (≈4) ☐ geographic + demographic profile (≈4) ☐ preferences matched to each product attribute (≈5) ☐ a reason the other segments don't fit, or the 5 criteria (≈2).</p>
+      </div></details>
+  </details>
+
+  <!-- ============ EXAM B ============ -->
+  <details class="exam"><summary>Exam B — Raíz Andina · the gyms of Valdora ⧉</summary>
+    <div class="callout trap"><span class="h">⧉ Invented cases</span>Both companies, markets and figures below are invented for practice. The concepts and frameworks asked for are the course's.</div>
+    <div class="card casetxt"><h4>Case 1 — Raíz Andina: from kiosk snack to national brand</h4>
+      <p>Raíz Andina is a Chilean company founded in 2015 that makes snack bars from dried fruit, nuts and quinoa grown by small producers in the south of Chile. Its original bar sells mostly in university kiosks and petrol-station convenience stores; sales have been flat for three years, but it is still the brand's main source of cash. In 2024 it launched a high-protein bar for gym-goers: the protein-snack category is growing about 20% a year, but Raíz Andina holds only 3% of it against two multinationals with larger budgets. In 2023 it also launched a children's lunch-box bar, whose category grows 2% a year and where Raíz Andina's share is very small; this line loses money.</p>
+      <p>Customers praise the short ingredient list and the story of the southern producers, and the brand won a national award for sustainable packaging. However, its prices are 25% above supermarket brands, it has no presence in the large supermarket chains, and its two-person marketing team has little budget. A new food-labelling law adds "high in" warning seals to many sugary snacks — Raíz Andina's bars carry none. Imported bars from neighbouring countries are entering at low prices.</p>
+      <p>The board is discussing three moves: (a) a chocolate-coated version of the original bar; (b) a line of frozen fruit ice-lollies under the Raíz Andina name; (c) a cheaper second bar for supermarkets under a new name, "Granito", so as not to damage Raíz Andina's premium image. It also wants a clear positioning before entering supermarkets.</p>
+    </div>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q1 · 25 pts</span>(a) Build a SWOT for Raíz Andina with at least two items per quadrant (15). (b) Place its three product lines in the BCG matrix and recommend an action for each (10).</summary>
+      <div class="ans">
+        <table class="t">
+          <tr><th></th><th>Positive</th><th>Negative</th></tr>
+          <tr><th>Internal</th><td><strong>Strengths:</strong> short, natural ingredient list · southern-producer story (origin, authenticity) · sustainable-packaging award · no warning seals</td><td><strong>Weaknesses:</strong> prices 25% above supermarket brands · no presence in big chains · small marketing team and budget · flat sales of the main bar</td></tr>
+          <tr><th>External</th><td><strong>Opportunities:</strong> protein category growing ~20% a year · labelling law penalises sugary rivals · demand for natural snacks</td><td><strong>Threats:</strong> two multinationals with bigger budgets · cheap imports · supermarket brands at lower prices</td></tr>
+        </table>
+        <p><strong>BCG</strong> (axes: market growth × relative share): original bar = <strong>cash cow</strong> (low growth, main cash source) → <em>hold/harvest</em> and fund the others · protein bar = <strong>question mark</strong> (high growth, 3% share) → <em>build</em> selectively or drop · lunch-box bar = <strong>dog</strong> (2% growth, small share, losses) → <em>divest</em> or reposition.</p>
+        <p class="small">Score-check: ☐ ≥2 correct items per quadrant, internal vs external right (≈12) ☐ SWOT drawn as a labeled grid (≈3) ☐ 3 lines placed with the axis logic (≈6) ☐ an action per line (build/hold/harvest/divest) (≈4).</p>
+      </div></details>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q2 · 25 pts</span>Write Raíz Andina's positioning statement (FOR / IS / AMONG / BECAUSE), say which type of positioning it uses, and test it with the six-point checklist. Which USP zone is its natural-ingredients claim in?</summary>
+      <div class="ans">
+        <p><strong>Statement:</strong> FOR health-conscious young adults who want a snack they can trust, RAÍZ ANDINA IS the natural snack bar AMONG packaged snacks, the one with nothing to hide, BECAUSE it is made only with fruit, nuts and quinoa from small southern Chilean producers — with no warning seals.</p>
+        <p><strong>Type:</strong> based on the <strong>brand</strong> (attributes, origin, purpose) — combinable with consumer-based (health-conscious lifestyle).</p>
+        <p><strong>Checklist:</strong> <strong>clear</strong> (one idea: natural, traceable) · <strong>relevant</strong> (health matters to the target; the law makes it salient) · <strong>distinctive</strong> (multinationals and imports lack the origin story) · <strong>credible</strong> (short label, no seals, award) · <strong>actionable</strong> (the product already delivers it) · <strong>sustainable</strong> (producer network is hard to copy; watch price-led imports).</p>
+        <p><strong>USP zone:</strong> <strong>winning zone</strong> — what the brand does well and the consumer wants, which competitors don't offer → make it bigger.</p>
+        <p class="small">Score-check: ☐ all four parts of the statement (≈8) ☐ type named + justified (≈4) ☐ all 6 checklist items applied (≈9) ☐ USP zone (≈4).</p>
+      </div></details>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q3 · 10 pts</span>Classify the board's three moves (a), (b), (c) using the brand-strategy matrix (brand name × product category) and give one risk of each.</summary>
+      <div class="ans">
+        <p>(a) Chocolate-coated original bar = <strong>line extension</strong> (existing name, existing category) — risk: diluting the "natural" promise. (b) Ice-lollies as Raíz Andina = <strong>brand extension</strong> (existing name, new category) — risk: weak credibility in frozen food. (c) "Granito" for supermarkets = <strong>multi-brand</strong> (new name, existing category) — protects the premium image (like CCU's beer tiers), but costs a new brand to build and may cannibalise.</p>
+        <p class="small">Score-check: ☐ 3 correct cells with the axis logic (≈6) ☐ one risk each (≈4).</p>
+      </div></details>
+
+    <div class="card casetxt"><h4>Case 2 — The gyms of Valdora</h4>
+      <p>Valdora is a city of 2 million people. A fitness chain wants to open new gyms and commissioned a study. It found: (1) <strong>"Office movers"</strong> — 25–40, office workers in the business district, train 2–3 times a week before or after work; value location near work and short sessions; around 180,000 people; reachable through company wellness agreements. (2) <strong>"Serious lifters"</strong> — 18–30, train 5–6 times a week, care about equipment and community, follow fitness influencers; around 60,000 people; two strong rival gyms already target them. (3) <strong>"Active seniors"</strong> — 60+, retired, want low-impact classes and supervision for health reasons; around 120,000 people; few gyms offer it; reachable through health centres and pension funds. (4) <strong>"January resolutioners"</strong> — all ages, sign up in January and stop in March; hard to identify in advance.</p>
+      <p>The chain is strong in small, well-located gyms and group classes; it has no heavy-lifting equipment and no medical staff yet.</p>
+    </div>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q4 · 25 pts</span>Classify the variables in the study as macro- or microsegmentation and by base (geographic, demographic, psychographic, behavioural). Then evaluate segments 1–3 with the five segmentation criteria in a table.</summary>
+      <div class="ans">
+        <p><strong>Macro</strong> (broad, known to all competitors): age (demographic) · occupation/retired (demographic) · business district (geographic). <strong>Micro</strong> (specific, a differentiation tool): training frequency (behavioural — usage rate) · benefits sought: location, equipment, supervision (behavioural) · community, influencers (psychographic — lifestyle/interests) · sign-up timing / resolution (behavioural — occasion).</p>
+        <table class="t">
+          <tr><th>Criterion</th><th>1 Office movers</th><th>2 Serious lifters</th><th>3 Active seniors</th></tr>
+          <tr><td>Measurable</td><td>✔ size known (~180k), company data</td><td>✔ ~60k</td><td>✔ ~120k, health/pension data</td></tr>
+          <tr><td>Substantial</td><td>✔ largest</td><td>~ smallest, contested</td><td>✔ large, underserved</td></tr>
+          <tr><td>Accessible</td><td>✔ company wellness agreements</td><td>✔ influencers</td><td>✔ health centres, pension funds</td></tr>
+          <tr><td>Differentiable</td><td>✔ convenience, short sessions</td><td>✔ equipment, community</td><td>✔ low impact, supervision</td></tr>
+          <tr><td>Actionable</td><td>✔ fits small gyms + classes</td><td>✘ needs heavy equipment</td><td>~ needs medical staff</td></tr>
+        </table>
+        <p>Segment 4 fails <strong>measurable/accessible</strong> — hard to identify in advance.</p>
+        <p class="small">Score-check: ☐ macro vs micro defined and applied (≈6) ☐ each variable given a base (≈6) ☐ 5×3 table with a case reason per cell (≈11) ☐ segment 4 comment (≈2).</p>
+      </div></details>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q5 · 15 pts</span>Place segments 1–3 on the targeting matrix (attractiveness × competitive position) and recommend which to target first.</summary>
+      <div class="ans">
+        <p><strong>Office movers:</strong> high attractiveness (largest, accessible) × strong position (small well-located gyms, classes) → <strong>first priority</strong>. <strong>Active seniors:</strong> high attractiveness (large, underserved) × medium position (classes yes, no medical staff) → <strong>selectively</strong> — invest if supervision is added. <strong>Serious lifters:</strong> lower attractiveness (smaller, two strong rivals) × weak position (no heavy equipment) → <strong>avoid</strong>.</p>
+        <p class="small">Score-check: ☐ both axes named (≈3) ☐ each segment placed with case reasons for both axes (≈9) ☐ a clear first target (≈3).</p>
+      </div></details>
+  </details>
+
+  <!-- ============ EXAM C ============ -->
+  <details class="exam"><summary>Exam C — Caféa Pro goes to Peru · Lumo scooters ⧉</summary>
+    <div class="callout trap"><span class="h">⧉ Invented cases</span>Both companies, markets and figures below are invented for practice. The concepts and frameworks asked for are the course's.</div>
+    <div class="card casetxt"><h4>Case 1 — Caféa Pro: selling coffee to offices in Lima</h4>
+      <p>Caféa Pro is a Chilean company that rents espresso machines to offices with a monthly fee that includes coffee beans, maintenance and repairs within 24 hours. After ten years in Chile it wants to enter Lima, Peru. Its contracts are signed for two years and usually require approval from several people: an office manager who notices the old machine keeps failing, the finance manager who negotiates payment terms, the general manager who signs, the staff who drink the coffee, and a purchasing assistant who decides which suppliers' proposals reach the general manager. Employees often suggest brands they like at home.</p>
+      <p>A consultancy estimates there are <strong>40,000 office coffee machines</strong> installed in Lima this year, a market expected to grow <strong>5%</strong> next year; Caféa Pro aims for an <strong>8% share</strong>. It also counts <strong>25,000 offices</strong> with 20+ employees that could rent one machine each, at about <strong>S/ 300 a month</strong>. Many of these offices like the idea but are locked into contracts with a rival until next year.</p>
+    </div>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q1 · 20 pts</span>Explain why selling to offices is B2B, naming the four B2B-vs-B2C differences applied to Caféa Pro, and map the buying centre (assign each role to a person in the case).</summary>
+      <div class="ans">
+        <p><strong>4 differences:</strong> 1) <strong>volume &amp; value</strong> — a recurring monthly fee per office over two years · 2) <strong>complexity of the process</strong> — several approvers · 3) <strong>length of the relationship</strong> — two-year contracts, renewals · 4) <strong>purchase criteria</strong> — business objectives, reliability (24-hour repairs), payment terms, not personal taste. Process contrast: rationality, deep research, business criteria, collective decision, long-term relationship.</p>
+        <p><strong>Buying centre:</strong> initiator — office manager (machine keeps failing) · influencer — employees suggesting brands · decider — general manager (signs) · buyer — finance manager (negotiates terms) · user — the staff · gatekeeper — purchasing assistant (controls which proposals reach the decider). Evaluate each with <strong>GRASP</strong>.</p>
+        <p class="small">Score-check: ☐ 4 differences named + applied (≈10) ☐ 6 roles each with a case person (≈10).</p>
+      </div></details>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q2 · 25 pts</span>(a) Using Method 1, forecast Caféa Pro's machines in Lima next year. (b) Using Method 2, estimate the annual market potential in soles of the 25,000 offices. (c) Define the potential, available, target and penetrated markets for this case.</summary>
+      <div class="ans">
+        <p><strong>(a) Method 1:</strong> market size × (1 + growth) × share = 40,000 × 1.05 × 8% = <strong>3,360 machines</strong>.</p>
+        <p><strong>(b) Method 2:</strong> buyers × quantity × occasions × price = 25,000 offices × 1 machine × 12 months × S/ 300 = <strong>S/ 90,000,000 a year</strong> (S/ 90M).</p>
+        <p><strong>(c)</strong> <strong>Potential</strong> — offices interested in renting a machine but lacking budget or access (e.g. locked into a rival's contract) · <strong>available</strong> — interested offices with budget and access (contract free, in Caféa Pro's delivery zone) · <strong>target</strong> — the part of the available market Caféa Pro chooses (e.g. offices with 20+ employees in Lima) · <strong>penetrated</strong> — offices that actually sign with Caféa Pro.</p>
+        <p class="small">Score-check: ☐ both formulas written (≈6) ☐ both results correct with units (≈8) ☐ 4 market levels defined for the case, with the locked-in offices placed correctly (≈11).</p>
+      </div></details>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q3 · 15 pts</span>Name the five sources of forecast data and say which two Caféa Pro should use to check its 8% assumption. What happens if it over-estimates demand?</summary>
+      <div class="ans">
+        <p><strong>Sources:</strong> survey of buyers · sales-force composite · expert opinion · past sales analysis · market test. <strong>Best two:</strong> a <strong>survey of buyers</strong> (Lima offices' purchase intentions) and a <strong>market test</strong> (a pilot in one district) — past sales from Chile don't transfer directly to a new country.</p>
+        <p><strong>Over-estimation:</strong> short run — financial cost, excess inventory (idle machines), product losses · long run — lower profitability, lost investors, lost partnerships. The assumptions to challenge: market size, share, growth, price-volume.</p>
+        <p class="small">Score-check: ☐ all 5 sources (≈5) ☐ 2 chosen with a reason (≈4) ☐ over-estimation costs, short and long run (≈6).</p>
+      </div></details>
+
+    <div class="card casetxt"><h4>Case 2 — Lumo: electric scooters in Puerto Celeste</h4>
+      <p>Lumo rents electric scooters by the minute through an app in Puerto Celeste, a hilly coastal city of 900,000 people. Its founders say "we are a scooter company" and invest mainly in faster scooters. Usage is falling: a new cable-car line and shared e-bikes now connect the hills with downtown, and many former users switched.</p>
+      <p>A typical user, Camila (22, student), lives on a hill and needs to get to class on time. She would love her own electric scooter, but it costs CLP 600,000; she rents Lumo for CLP 1,200 a ride. Before her first ride she read reviews, asked friends and compared Lumo with the bus and e-bikes; she chose Lumo for speed, but her parents worry about safety. After two months she rates Lumo 6/10 because scooters are often out of battery. In evenings Lumo raises prices with demand; users complain on social media. Lumo also runs frequent "50% off" weekends.</p>
+    </div>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q4 · 25 pts</span>(a) Identify Camila's need, want and demand (6). (b) Walk her through the five steps of the buyer decision process with case facts (12). (c) Name two groups of factors influencing her decision and the specific factor in each (7).</summary>
+      <div class="ans">
+        <p><strong>(a)</strong> Need — getting to class on time (transport) · want — her own electric scooter · demand — what she buys within budget: a CLP 1,200 Lumo ride.</p>
+        <p><strong>(b)</strong> 1) <strong>need recognition</strong> — gap between living on a hill and arriving on time · 2) <strong>information search</strong> — reviews (public), friends (personal), app/ads (commercial) · 3) <strong>evaluation</strong> — Lumo vs bus vs e-bikes on speed (compensatory: speed outweighs safety worries) · 4) <strong>purchase decision</strong> — chooses Lumo; her parents' attitude could have intervened · 5) <strong>post-purchase</strong> — rates 6/10 because of batteries; risk of switching and negative word of mouth.</p>
+        <p><strong>(c)</strong> <strong>Social</strong> — family (parents' safety concern), reference group (friends) · <strong>personal</strong> — age/life stage, economic situation (student budget) · (also circumstantial — low-involvement repeated decision).</p>
+        <p class="small">Score-check: ☐ need/want/demand correct (≈6) ☐ 5 steps in order, each with a case fact (≈12) ☐ 2 factor groups + specific factor (≈7).</p>
+      </div></details>
+
+    <details class="q" style="border-left-color:var(--accent)"><summary><span class="type">Q5 · 15 pts</span>Diagnose Lumo with marketing myopia and recommend two price/promotion decisions consistent with the course.</summary>
+      <div class="ans">
+        <p><strong>Myopia:</strong> Lumo defines itself by its product ("a scooter company") instead of the customer need — <strong>urban transportation / getting around the hills</strong>. That is why the cable car and e-bikes, substitutes for the need, are taking its customers (like Levitt's railroads). Fix: redefine the business around the need (e.g. combine scooters with e-bikes or integrate with the cable car) and fix the post-purchase problem (battery availability).</p>
+        <p><strong>Price/promotion:</strong> 1) <strong>Dynamic pricing</strong> is damaging the brand (as in the Oasis case) — cap it or communicate it transparently. 2) Frequent <strong>"50% off"</strong>: "consumers learn" — don't make the discount price the everyday price; use promotions for trial and to reward loyalty instead (e.g. a monthly student pass), not as the everyday price.</p>
+        <p class="small">Score-check: ☐ myopia defined + product vs need applied (≈7) ☐ 2 decisions, each tied to a course principle and a case fact (≈8).</p>
+      </div></details>
+  </details>
+</section>
 
 
 <!-- ============ MOCK TEST (replace this whole block each evaluation) START ============ -->
